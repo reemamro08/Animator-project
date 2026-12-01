@@ -181,3 +181,86 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
   height: min(100cqw, 100cqh);
 }
 
+
+.canvas-area {
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 6px;
+  padding: 12px;
+}
+
+.studio-stage {
+  flex: 1 1 0;
+  min-height: 0;
+  width: 100%;
+  container-type: size;
+  display: grid;
+  place-items: center;
+}
+
+.studio-stage .canvas {
+  width: min(100cqw, 100cqh);
+  height: min(100cqw, 100cqh);
+}
+
+.canvas-area .output {
+  flex: 0 1 auto;
+  max-height: 90px;
+  padding: 4px;
+}
+
+.canvas-area .output:empty {
+  display: none;
+}
+
+.canvas-area > input {
+  width: min(240px, 90%);
+  flex-shrink: 0;
+}
+
+.extension-controls {
+  width: 100%;
+  max-height: 42%;
+  overflow-y: auto;
+  flex-shrink: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  background: #1a1a2e;
+  border-radius: 8px;
+}
+
+.extension-controls h3 {
+  width: 100%;
+  text-align: center;
+  font-size: 15px;
+}
+
+.studio-slider {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 11px;
+  flex: 1 1 145px;
+}
+
+.studio-slider input {
+  width: 100%;
+}
+
+.canvas-area button,
+.canvas-area select {
+  background: #292947;
+  color: #f1e6ce;
+  border: 1px solid #51517a;
+  border-radius: 5px;
+  padding: 5px 8px;
+  cursor: pointer;
+}
+
+.canvas-area input {
+  accent-color: #a89bff;
+}
